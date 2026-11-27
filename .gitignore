@@ -1,0 +1,18 @@
+# Chaves e informações sensíveis
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambientes virtuais
+venv/
+.venv/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
