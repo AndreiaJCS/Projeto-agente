@@ -41,9 +41,8 @@ formato das respostas.
   Groq API     Acesso ao modelo de linguagem
   `os`         Módulo importado para interação com o sistema operacional
 
-### Modelo de linguagem
-
-`openai/gpt-oss-20b`
+## Modelo de Linguagem  
+openai/gpt-oss-20b`
 
 ## Como o agente responde
 
